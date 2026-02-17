@@ -1,0 +1,25 @@
+
+http-clients:
+  internal:
+    api-order-service-v1:
+      base-url: http://api-order-service-v1/api/v1/orders
+      timeout: 5s
+    api-payment-service-v1:
+      base-url: http://api-payment-service-v1/api/v1/payments
+      timeout: 5s
+    api-payment-service-v2:
+      base-url: http://api-payment-service-v2/api/v2/payments
+      timeout: 5s
+    api-restaurant-service-v1:
+      base-url: http://api-restaurant-service-v1/api/v1/restaurants
+      timeout: 5s
+    api-restaurant-service-v2:
+      base-url: http://api-restaurant-service-v2/api/v2/restaurants
+      timeout: 5s
+    api-delivery-service-v1:
+      base-url: http://api-delivery-service-v1/api/v1/delivery
+      timeout: 5s
+  external:
+    api-visa-v1:
+      base-url: http://localhost:52010/api/visa
+      timeout: 5s
